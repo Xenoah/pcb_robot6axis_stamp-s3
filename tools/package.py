@@ -13,7 +13,7 @@ def files():
    if p.suffix in ['.bin','.elf','.map']:continue
    if top=='sources' and p.suffix not in ['.json','.md','.txt']:continue
    if top=='checks' and p.name in ['browser-executable.txt','build-tools-install.log','web-install.log','idf-environment.log','sdk-export.log']:continue
-   if top=='firmware' and p.name.startswith('sdkconfig') and p.name not in ['sdkconfig.defaults','sdkconfig.mcpwm.defaults','sdkconfig.ledc.defaults','sdkconfig.oled-study.defaults']:continue
+   if p.parent==ROOT/'firmware' and p.name.startswith('sdkconfig') and p.name not in ['sdkconfig.defaults','sdkconfig.mcpwm.defaults','sdkconfig.ledc.defaults','sdkconfig.oled-study.defaults']:continue
    out.append(p)
  for f in ['README.md','AGENTS.md','.gitignore']:out.append(ROOT/f)
  return sorted(out)
