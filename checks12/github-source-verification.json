@@ -1,0 +1,8 @@
+{
+  "repository": "Xenoah/pcb_robot6axis_stamp-s3",
+  "tested_source_commit": "1da9abd6c7a17967fb08aa2462a7676144aef1e2",
+  "test_entry": "bash tools/run-12-tests.sh",
+  "fresh_github_source_tests": "passed",
+  "normalization": "official-audit.csv canonical LF; generator updated",
+  "changes_after_source_test": "audit CSV generator newline setting, gitignore and verification records only; no firmware/UI source changes"
+}

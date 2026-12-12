@@ -23,3 +23,5 @@
 全12出力の波形・同期スキュー・起動グリッチ、無線同時動作、USB、BLE、OTA、通信途絶、実機の遮断／PG／ARMエッジ／復帰、電流・温度・突入・短絡・電圧、実サーボの版／最大電流／実角度は未検証。部品のメーカーPDF取得が403になったものは`datasheet-manifest.json`に未確認と記録しています。
 
 JLCPCB公開検索APIへのPOSTは自動承認レビューにより「既存のGET限定監査ルールに反する」として実行前に拒否されました。同じPOSTを再試行せず、GETの公式個別ページで調査を継続しました。BOM／設計の外部送信・見積・発注は行っていません。
+
+GitHubコミット`1da9abd6c7a17967fb08aa2462a7676144aef1e2`を新規ZIPで読み戻し、配布入口`bash tools/run-12-tests.sh`から507チェック・補助状態・14246運動学assertions・20停止ポリシーassertionsを再実行して合格しました（`checks12/github-host-tests.log`）。CSVのCRLF/LF差はLFへ統一し、再生成スクリプトにも反映しました。

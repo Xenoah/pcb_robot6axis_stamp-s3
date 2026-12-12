@@ -28,3 +28,6 @@ web12/node_modules/
 power-revE/sources/*.pdf
 power-revE/sources/*.txt
 power-revE/sources/*.html
+
+.qa12-github/
+*.local.json

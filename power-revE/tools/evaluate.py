@@ -33,5 +33,5 @@ parts=[]
 for p in sorted((R/'catalog').glob('C*.json')):
  d=json.loads(p.read_text());parts.append({k:d.get(k) for k in ['code','mpn','manufacturer','classification','pcba_type','assembly_type','package','stock','retrieved_utc','url','page_sha256']})
 with (R/'catalog'/'official-audit.csv').open('w') as f:
- w=csv.DictWriter(f,fieldnames=list(parts[0]));w.writeheader();w.writerows(parts)
+ w=csv.DictWriter(f,fieldnames=list(parts[0]),lineterminator="\n");w.writeheader();w.writerows(parts)
 print(json.dumps({'checks':'budget invariants and USB path model passed','official_parts_verified':len(parts),'input_cont_a':rows[0]['input_a'],'input_short_a':rows[1]['input_a'],'qualified':False},indent=2))

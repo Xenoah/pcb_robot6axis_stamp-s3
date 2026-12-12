@@ -1,0 +1,7 @@
+12-port dual-group PWM host mock: 507 checks passed (NOT waveform evidence)
+aux config/range/slew/off/rearm and unqualified power tests passed
+LIN TRAPEZOID: observed commanded cross-track 0.0150685 mm, max Cartesian 13.6169 mm/s; host preflight 0.166326 ms
+LIN S_CURVE: observed commanded cross-track 0.0150734 mm, max Cartesian 13.6069 mm/s; host preflight 0.088334 ms
+Yaw wrap: largest command-pose step 0.0386186 deg; host preflight 0.16036 ms (not ESP timing)
+passed 14246 assertions (simulation only)
+gate_policy: 20 assertions passed (portable policy, not PCB timing)
