@@ -1,0 +1,14 @@
+code,mpn,manufacturer,package,classification,pcba_type,assembly_type,stock,available_order_qty,retrieved_utc,url,release_status
+C15127,AO3401A,Alpha & Omega Semicon,SOT-23,Basic,Economic and Standard,SMT Assembly,803130,668427,2026-12-12T00:10:10.288019+00:00,https://jlcpcb.com/partdetail/C15127,NOT_APPROVED
+C19857269,54-00166,Tensility International,Plugin,Extended,Economic and Standard,Wave Soldering,0,0,2026-12-12T00:03:02.942501+00:00,https://jlcpcb.com/partdetail/C19857269,NOT_APPROVED
+C20917,AO3400A,Alpha & Omega Semicon,SOT-23,Basic,Economic and Standard,SMT Assembly,1379702,1219147,2026-12-12T00:10:10.284693+00:00,https://jlcpcb.com/partdetail/C20917,NOT_APPROVED
+C2155779,TPS259823LNRGER,Texas Instruments,VQFN-24(4x4),Extended,Economic and Standard,SMT Assembly,996,992,2026-12-12T00:10:11.070711+00:00,https://jlcpcb.com/partdetail/C2155779,NOT_APPROVED
+C22452,SS54,MDD(Microdiode Semiconductor),SMA(DO-214AC),Basic,Economic and Standard,SMT Assembly,1137717,1046552,2026-12-12T00:02:58.162272+00:00,https://jlcpcb.com/partdetail/C22452,NOT_APPROVED
+C3096093,PJ-102AH,Same Sky/CUl,Plugin,Extended,Economic and Standard,Wave Soldering,2,0,2026-12-12T00:03:02.943802+00:00,https://jlcpcb.com/partdetail/C3096093,NOT_APPROVED
+C49851,INA226AIDGSR,Texas Instruments,VSSOP-10,Extended,Economic and Standard,SMT Assembly,30691,28425,2026-12-12T00:10:01.336781+00:00,https://jlcpcb.com/partdetail/C49851,NOT_APPROVED
+C51661,XL4015E1,XLSEMI,TO-263-5,Extended,Economic and Standard,SMT Assembly,58658,57761,2026-12-12T00:02:58.161721+00:00,https://jlcpcb.com/partdetail/C51661,NOT_APPROVED
+C7950,,,,unconfirmed,,,,,2026-12-12T00:10:01.338521+00:00,https://jlcpcb.com/partdetail/C7950,NOT_APPROVED
+C7955,,,,unconfirmed,,,,,2026-12-12T00:10:01.337726+00:00,https://jlcpcb.com/partdetail/C7955,NOT_APPROVED
+C9864,TPS5430DDAR,Texas Instruments,SOIC-8-EP,Basic,Economic and Standard,SMT Assembly,282328,253778,2026-12-12T00:02:58.157847+00:00,https://jlcpcb.com/partdetail/C9864,NOT_APPROVED
+C9900039960,SSD1306,JLCPCB Assembly,Straight，P=2.54mm,Extended,Economic and Standard,Wave Soldering,0,0,2026-12-12T00:03:03.537718+00:00,https://jlcpcb.com/partdetail/C9900039960,NOT_APPROVED
+C9900045120,OLED0.96InchSSD1306,JLCPCB Assembly,OLED-SMD,Extended,Standard Only,SMT Assembly,0,0,2026-12-12T00:03:06.686245+00:00,https://jlcpcb.com/partdetail/C9900045120,NOT_APPROVED

@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> microrobot6-pendant@0.1.0 test
+> node --experimental-strip-types --test test/sim.test.ts
+
+✔ default standard DH has finite nonsingular start, seeded inverse, directional TOOL motion (5.214633ms)
+✔ bounds, quintic/trapezoidal profiles and preflight singular crossing (3.262488ms)
+✔ parser and validation accept exact conventions, reject range, jumps and invalid references (1.266142ms)
+✔ independent JOINT JOG, exact TEACH point and project roundtrip preserve commands only (2.807585ms)
+✔ AUTO one instruction, pause/run/resume, WAIT DI and safety stop (1.248346ms)
+✔ PTP then LIN reaches taught command, DONE clears DO, and busy motion cannot be queued (3.341366ms)
+✔ malformed import is atomic and loop ends with a fault, not UI lockup (1.977934ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.880884

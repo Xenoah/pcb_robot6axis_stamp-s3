@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "scenario": "continuous_target",
+      "servo_A": 6,
+      "servo_W": 33.0,
+      "efficiency_assumed": 0.85,
+      "servo_converter_loss_W": 5.823529411764707,
+      "logic_converter_loss_W": 0.5294117647058825,
+      "input_A_at_low_line": 2.0120162079083412,
+      "input_path_loss_W": 1.1066089143495879,
+      "total_input_W_at_low_line": 43.45955009082017,
+      "shunt_loss_W": 0.36,
+      "shunt_drop_V": 0.06,
+      "external_meter_loop_max_ohm": 0.016666666666666666
+    },
+    {
+      "scenario": "short_target_duration_unqualified",
+      "servo_A": 8,
+      "servo_W": 44.0,
+      "efficiency_assumed": 0.8,
+      "servo_converter_loss_W": 11.0,
+      "logic_converter_loss_W": 0.75,
+      "input_A_at_low_line": 2.7909738717339665,
+      "input_path_loss_W": 1.5350356294536818,
+      "total_input_W_at_low_line": 60.28503562945368,
+      "shunt_loss_W": 0.64,
+      "shunt_drop_V": 0.08,
+      "external_meter_loop_max_ohm": 0.0125
+    }
+  ],
+  "estimates": {
+    "three_independent_buck_option": {
+      "total_current_is_not_shared_rail_rating": true,
+      "continuous_per_bank_A": 2,
+      "balanced_peak_per_bank_A": 2.6666666666666665,
+      "L_nom_uH": 15,
+      "L_min_uH": 12,
+      "fs_min_Hz": 400000.0,
+      "ripple_pp_A": 0.9071180555555555,
+      "peak_inductor_current_at_balanced_peak_A": 3.120225694444444,
+      "TPS5430_internal_peak_limit_range_A": [
+        4,
+        6
+      ],
+      "require_Isat_margin_above_fault_peak_A": 6,
+      "feedback_10k_35k1_nominal_V": 5.50671,
+      "output_voltage_corner_1percent_resistors_V": [
+        5.310832079207921,
+        5.703231818181819
+      ]
+    },
+    "rail_dc_example": {
+      "one_rail_ohm_at20C": 0.0030714285714285717,
+      "not_ampacity_or_thermal_validation": true
+    },
+    "transient_example": {
+      "step_A": 2,
+      "response_s": 0.0005,
+      "allowed_droop_V": 0.2,
+      "ideal_C_F": 0.005,
+      "excludes_ESR_and_control_stability": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="640" viewBox="0 0 1170 640">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path fill="context-stroke" d="M0 0L10 5L0 10z"/></marker></defs>
+<style>text{font-family:system-ui,sans-serif;fill:#dce9f1;font-size:15px}.h{font-size:19px;font-weight:700}.t{font-size:28px;font-weight:800;letter-spacing:2px}.m{fill:#97b5c6}.box{fill:#142833;stroke:#3b5964;stroke-width:2}.p{stroke:#ffa663;fill:none;stroke-width:3;marker-end:url(#a)}.s{stroke:#4be0cf;fill:none;stroke-width:2.4;marker-end:url(#a)}.d{stroke:#acc3d9;fill:none;stroke-width:2;stroke-dasharray:5 4;marker-end:url(#a)}</style>
+<rect width="1170" height="640" fill="#101a23"/><text x="34" y="52" class="t">MICROROBOT-6 / REV B</text><text x="35" y="81" class="m">CONTROL AND POWER   •   EXTERNAL SELV 5 V   •   PROTOTYPE ONLY</text>
+<path class="p" d="M200 158H243M431 158H493M694 158H757M906 158H961"/>
+<path class="p" d="M322 200V264M322 353V548H508"/>
+<path class="s" d="M168 484H457V377H491M168 566H470V396H491M597 455V412M600 264V201M696 346H756M903 346H1020V247M755 546H846V399"/>
+<path class="d" d="M831 201V292"/>
+<g><rect class="box" x="35" y="116" width="165" height="84" rx="8"/><text x="49" y="145" class="h">J1 · DC 5 V</text><text x="49" y="175">1:+5 V  2:GND</text></g>
+<g><rect class="box" x="245" y="116" width="186" height="84" rx="8"/><text x="259" y="145" class="h">F1 + Q1</text><text x="259" y="175">Fuse + reverse FET</text></g>
+<g><rect class="box" x="495" y="116" width="199" height="84" rx="8"/><text x="509" y="145" class="h">U1 · eFuse</text><text x="509" y="175">Hardware servo cutoff</text></g>
+<g><rect class="box" x="759" y="116" width="147" height="84" rx="8"/><text x="771" y="145" class="h">R5 + INA226</text><text x="771" y="175">10 mΩ · I²C 0x40</text></g>
+<g><rect class="box" x="963" y="110" width="172" height="137" rx="8"/><text x="976" y="139" class="h">J7–J12 · SERVOS</text><text x="976" y="168">1 · GND</text><text x="976" y="195">2 · SWITCHED 5 V</text><text x="976" y="222">3 · 3.3 V PWM</text></g>
+<g><rect class="box" x="244" y="266" width="181" height="87" rx="8"/><text x="258" y="295" class="h">U2 · 3.3 V DC/DC</text><text x="258" y="325">Separate logic supply</text></g>
+<g><rect class="box" x="493" y="266" width="203" height="144" rx="8"/><text x="507" y="296" class="h">Hard ARM latch</text><text x="507" y="325">NC okay + request</text><text x="507" y="352">Input supply valid</text><text x="507" y="379">New physical ARM edge</text></g>
+<g><rect class="box" x="758" y="294" width="145" height="103" rx="8"/><text x="772" y="325" class="h">PWM buffer</text><text x="772" y="353">High-Z on stop</text><text x="772" y="379">Rail PG required</text></g>
+<g><rect class="box" x="35" y="451" width="174" height="67" rx="8"/><text x="49" y="479" class="h">J2 · STOP (NC)</text><text x="49" y="503">Dry contact, no 24 V</text></g>
+<g><rect class="box" x="35" y="533" width="174" height="66" rx="8"/><text x="49" y="562" class="h">J3 · ARM (NO)</text><text x="49" y="586">Momentary only</text></g>
+<g><rect class="box" x="510" y="457" width="245" height="133" rx="8"/><text x="524" y="488" class="h">ESP32-S3-WROOM-1</text><text x="524" y="516">REQ, STOP_OK, PG, 6 PWM</text><text x="524" y="542">USB data only · Local Web</text><text x="524" y="568">Command angle ≠ actual</text></g>
+<text x="876" y="499" class="m">Mechanical support required</text><text x="876" y="530" class="m">before stopping or power-off.</text><text x="876" y="568" class="m">No physical validation.</text>
+</svg>

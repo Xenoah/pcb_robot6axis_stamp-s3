@@ -1,0 +1,2 @@
+CONFIG_MR6_PWM_LEDC=y
+# CONFIG_MR6_PWM_MCPWM is not set

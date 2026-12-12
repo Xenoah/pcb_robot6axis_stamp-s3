@@ -1,0 +1,8 @@
+pwm driver host mock: 191 checks passed; MCPWM=1 (not physical waveform evidence)
+pwm driver host mock: 26 checks passed; MCPWM=0 (not physical waveform evidence)
+LIN TRAPEZOID: observed commanded cross-track 0.0150685 mm, max Cartesian 13.6169 mm/s; host preflight 0.106188 ms
+LIN S_CURVE: observed commanded cross-track 0.0150734 mm, max Cartesian 13.6069 mm/s; host preflight 0.088619 ms
+Yaw wrap: largest command-pose step 0.0386186 deg; host preflight 0.031039 ms (not ESP timing)
+passed 14246 assertions (simulation only)
+gate_policy: 20 assertions passed (portable policy, not PCB timing)
+SSD1306 host: 1024 framebuffer bytes + 74 bounded I2C packets, offline backoff, read-only status labels passed; no hardware tested

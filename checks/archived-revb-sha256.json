@@ -1,0 +1,54 @@
+[
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.kicad_sym",
+    "sha256": "31504b356aeb9a662d351b109f70d756b30748d7027216a00c58cb8a5fd0fab5"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/ATTRIBUTION.md",
+    "sha256": "e9d6063e663e2c55e1a13d03130350397956c6f6af659e589655da8d151b8e46"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/DGS0010A_VSSOP.kicad_mod",
+    "sha256": "d359eafbcdf30b0b019999d9d74e33297d73a87a49efc627f6c8de6c0994d2ca"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/ESP32-S3-WROOM-1_Overhang.kicad_mod",
+    "sha256": "59b5056706c2160d16ca3b6d31a0fef9077a221b197de9f80be27ff25a28ef34"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/LICENSE-KICAD.md",
+    "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/R78K-1.0_SIP3.kicad_mod",
+    "sha256": "c2317937114e06e6b56846cb6fba34af5fb5fc8390a057b1979c1cedd3dfd369"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/RGE0024M_DualPad.kicad_mod",
+    "sha256": "33938f69214712da6695ae5b5d8e3f5c5d44731beff19e4f87602bb17c731310"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/USB_C_HRO_TYPE-C-31-M-12_Edge.kicad_mod",
+    "sha256": "b513bfe507c2c1532ce089487cb4fb14d90d2d87c9e2e89f2244757821c9975a"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_pcb",
+    "sha256": "aa103d87df3b736926a08a1967b36dd69bd67de5aaa18baf898a79072757669d"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_pro",
+    "sha256": "e4cdfe633ba93e4190fb0e961bb41ff1d5f38e8e5c1b0df667c8bd8cba62a6c4"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_sch",
+    "sha256": "66d5afe76a7cc7fdc76707386f1ab1d1562eb4fd3eae3eaa34c1f92c09524c73"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/fp-lib-table",
+    "sha256": "35ad267c666ca6d1866323a9e1568d819b6db9853085fe6a61f924d467a8d870"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/sym-lib-table",
+    "sha256": "7c3019db2af21589ee447c9543140fed4308f376a43c2e955f06ba26dcea14bc"
+  }
+]

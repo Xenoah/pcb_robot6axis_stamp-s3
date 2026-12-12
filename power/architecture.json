@@ -1,0 +1,99 @@
+{
+  "status": "CONCEPT_ONLY_NOT_MANUFACTURING_NETLIST",
+  "input_nominal_V": 24,
+  "servo_nominal_V": 5.5,
+  "required_layers": 2,
+  "max_board_mm": [
+    100,
+    100
+  ],
+  "blocks": {
+    "JACK": "24 V DC jack",
+    "TERMINAL": "24 V screw terminal",
+    "PROTECT_A": "Fuse / reverse / backfeed A",
+    "PROTECT_B": "Fuse / reverse / backfeed B",
+    "OR_OV": "OR / inrush / OV",
+    "LOGIC": "Logic 5 V / USB isolation",
+    "BUCK": "5.5 V 6 A / 8 A target",
+    "LIMIT": "Upstream current limit / fuse",
+    "I_OUT": "Current meter outgoing",
+    "METER_OR_LINK": "External ammeter OR rated short link",
+    "I_RETURN": "Current meter return",
+    "HARD_CUT": "Independent STOP / latch / power cut",
+    "SHUNT": "Internal shunt / monitor",
+    "SERVO": "6 branch protections / servo outputs",
+    "V_SENSE": "Protected voltage sense + GND",
+    "NC_STOP": "NC external STOP",
+    "ARM": "New physical ARM edge + REQ"
+  },
+  "power_edges": [
+    [
+      "JACK",
+      "PROTECT_A"
+    ],
+    [
+      "TERMINAL",
+      "PROTECT_B"
+    ],
+    [
+      "PROTECT_A",
+      "OR_OV"
+    ],
+    [
+      "PROTECT_B",
+      "OR_OV"
+    ],
+    [
+      "OR_OV",
+      "LOGIC"
+    ],
+    [
+      "OR_OV",
+      "BUCK"
+    ],
+    [
+      "BUCK",
+      "LIMIT"
+    ],
+    [
+      "LIMIT",
+      "I_OUT"
+    ],
+    [
+      "I_OUT",
+      "METER_OR_LINK"
+    ],
+    [
+      "METER_OR_LINK",
+      "I_RETURN"
+    ],
+    [
+      "I_RETURN",
+      "HARD_CUT"
+    ],
+    [
+      "HARD_CUT",
+      "SHUNT"
+    ],
+    [
+      "SHUNT",
+      "SERVO"
+    ],
+    [
+      "SHUNT",
+      "V_SENSE"
+    ]
+  ],
+  "control_edges": [
+    [
+      "NC_STOP",
+      "HARD_CUT"
+    ],
+    [
+      "ARM",
+      "HARD_CUT"
+    ]
+  ],
+  "meter_location": "servo high-side before hard cut",
+  "ground": "common low impedance; never routed through low-side meter"
+}

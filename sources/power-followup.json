@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://tensility.s3.us-west-2.amazonaws.com/imports/product_spec_sheets/54-00166.pdf",
+    "file": "sources/tensility-54-00166.pdf",
+    "bytes": 321480,
+    "sha256": "9a14474a4048ae0a552d2399e95942bf54abe26c9a99214086cd66387172e50c",
+    "retrieved_utc": "2026-12-12T00:09:55.008559+00:00"
+  },
+  {
+    "url": "https://downloads.parallax.com/package/parallax-standard-servo-downloads/",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.parallax.com/products/parallax-standard-servo/",
+    "file": "sources/parallax-product.html",
+    "bytes": 548726,
+    "sha256": "d8a57816ffe7e16016b4883dcd76a27ea025dde471557a3f6f4b0f7dc2d47908",
+    "retrieved_utc": "2026-12-12T00:10:01.258058+00:00"
+  }
+]

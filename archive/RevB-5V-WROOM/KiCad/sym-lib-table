@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "MR6") (type "KiCad") (uri "${KIPRJMOD}/MR6.kicad_sym") (options "") (descr "MicroRobot custom pin maps")))

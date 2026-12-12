@@ -1,0 +1,6 @@
+# IDF 5.5.3 CTRL_FUNC_IN_IRAM omits this public API. Keep the ISR call in IRAM.
+[mapping:mr6_pwm_force]
+archive: libesp_driver_mcpwm.a
+entries:
+    if MR6_PWM_MCPWM = y:
+        mcpwm_gen: mcpwm_generator_set_force_level (noflash)

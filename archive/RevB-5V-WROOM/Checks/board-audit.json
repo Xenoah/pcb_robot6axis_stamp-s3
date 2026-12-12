@@ -1,0 +1,37 @@
+{
+  "pcb_filename": "MicroRobot-6.kicad_pcb",
+  "copper_layers": 2,
+  "outline_mm": [
+    98.0,
+    98.0
+  ],
+  "edge_shapes": [
+    "Line",
+    "Line",
+    "Line",
+    "Line"
+  ],
+  "outlined_with_stroke_mm": [
+    98.05,
+    98.05
+  ],
+  "tracks_by_cu_layer": {
+    "F.Cu": 673,
+    "B.Cu": 246
+  },
+  "vias": 118,
+  "copper_areas": {
+    "('F.Cu', '/GND')": 1,
+    "('B.Cu', '/GND')": 1
+  },
+  "checked_netlist_pins": 353,
+  "netlist_misses": [],
+  "DRC": {
+    "errors": 0,
+    "warnings": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "invariants_passed": 33,
+  "issues": []
+}

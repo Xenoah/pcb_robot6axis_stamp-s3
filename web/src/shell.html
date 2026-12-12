@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="MicroRobot-6 オフライン対応ティーチングペンダント">
+<title>MicroRobot-6 | ティーチングペンダント</title>
+<style>{{CSS}}</style></head>
+<body>
+<header class="topbar">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40"><path d="M7 32H33M12 30L17 17L28 21L32 11M17 17L23 8H32V11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><circle cx="17" cy="17" r="3" fill="#081219" stroke="currentColor" stroke-width="2"/><circle cx="28" cy="21" r="2.5" fill="#081219" stroke="currentColor" stroke-width="2"/></svg><div><p class="micro">6-AXIS MOTION CONTROL</p><h1>MicroRobot-6</h1></div></div>
+  <div class="unit"><span class="eyebrow">PENDANT / MR6</span><span>ESP32-S3 制御系 <strong>•</strong> v0.1</span></div>
+  <div class="toptools"><div class="seg link-select" aria-label="接続先"><button id="sim-view" class="selected" aria-pressed="true">SIM</button><button id="device-view" aria-pressed="false">実機</button></div><button class="stop" id="stop"><span class="stop-icon" aria-hidden="true"></span>ソフト停止</button></div>
+</header>
+<div class="ticker">
+  <div class="badge" id="source"><i></i><span id="source-label">オフライン SIM</span></div>
+  <span class="grace" id="power">サーボ電源：なし（シミュレーション）</span>
+  <span class="grace" id="sensor">5 V系計測：実機接続時のみ</span>
+  <span class="mono motion-badge" id="run-status">IDLE</span>
+</div>
+
+<main class="workspace">
+  <section class="panel visual" aria-labelledby="model-h">
+    <header class="panel-head"><div><p class="eyebrow">01 / MODEL</p><h2 id="model-h">6軸ロボット</h2></div><div class="viewtools"><span class="pill">指令モデル</span><button id="view-home" title="カメラの向きを戻す">ビュー初期化</button></div></header>
+    <div class="stage"><div id="viewport"></div><div class="stage-banner"><span>TCP / 3D VIEW</span><small>ドラッグ：回転 · ホイール：拡大</small></div><div class="axes-key"><span class="axis-x">X</span><span class="axis-y">Y</span><span class="axis-z">Z</span></div><div id="no-3d" hidden>3D表示には WebGL 2 が必要です。操作と数値表示は利用できます。</div></div>
+    <div class="pose-head"><span>TCP 姿勢</span><span class="hint" id="position-note">DH仮形状・エンコーダなし</span></div>
+    <div class="pose" id="pose"></div>
+    <section class="notice" id="arm-note"><strong>シミュレーション中</strong><span>この画面の操作でサーボ電源は入りません。</span></section>
+  </section>
+  <section class="panel tools" aria-label="操作パネル">
+    <header class="panel-head"><div><p class="eyebrow">02 / CONTROL</p><h2>操作パネル</h2></div><div class="seg" aria-label="運転モード"><button id="teach-mode" class="selected" aria-pressed="true">TEACH</button><button id="auto-mode" aria-pressed="false">AUTO</button></div></header>
+    <div class="tabs" aria-label="機能">
+      <button data-tab="jog" aria-selected="true" id="tab-jog">JOG</button>
+      <button data-tab="points" aria-selected="false">教示点</button>
+      <button data-tab="script" aria-selected="false">運転</button>
+      <button data-tab="io" aria-selected="false">I/O</button>
+      <button data-tab="settings" aria-selected="false">設定</button>
+    </div>
+    <section data-page="jog" class="page">
+      <div class="row end"><div><h3>座標操作</h3><p class="hint">押すたびに指定量だけ移動</p></div><div class="seg" aria-label="JOG軸"><button id="joint-frame" class="selected" aria-pressed="true">関節</button><button id="cart-frame" aria-pressed="false">XYZ</button></div></div>
+      <div class="step-row"><label>刻み <select id="step-size" aria-label="JOG刻み"><option value="1">1</option><option value="2">2</option><option value="5" selected>5</option></select></label><label id="frame-wrap" hidden>座標系 <select id="frame" aria-label="座標系"><option value="base">ベース</option><option value="tool">ツール</option></select></label><span class="unit-note" id="step-unit">° / クリック</span></div>
+      <div class="joglist" id="joglist"></div>
+      <button id="sim-home" class="quiet wide">シミュレーターの初期位置に戻す</button>
+    </section>
+    <section data-page="points" class="page" hidden>
+      <div class="row"><div><h3>教示点メモリー</h3><p class="hint">記憶するのは指令角度です。</p></div><span id="point-count" class="pill">0 / 64</span></div>
+      <div class="point-input"><label for="pid">P番号</label><input id="pid" type="number" min="1" max="999" value="3"><button id="capture" class="primary">現在位置を登録</button></div>
+      <div class="points" id="points"></div>
+    </section>
+    <section data-page="script" class="page" hidden>
+      <div class="row"><div><h3>ロボットプログラム</h3><p class="hint" id="script-status">1行ずつ確認し、適用してから運転。</p></div><span class="pill mono" id="line-number">—</span></div>
+      <label class="sr-only" for="script">プログラム</label><textarea id="script" rows="11" spellcheck="false" autocapitalize="off"></textarea>
+      <div class="button-row"><button id="apply-program" class="primary">適用</button><button id="run">連続実行</button><button id="step">ステップ</button><button id="pause">一時停止</button><button id="resume">再開</button></div>
+      <p class="hint code-hint">J P[1] 30% FINE ・ L P[2] 50mm/s FINE ・ WAIT DI[1]=ON ・ END</p>
+    </section>
+    <section data-page="io" class="page" hidden>
+      <div class="row"><div><h3>I/Oモニター</h3><p class="hint">仮想DI/DO。外部停止回路とは別系統です。</p></div></div>
+      <p class="eyebrow mt">DIGITAL IN / DI</p><div id="di" class="io-grid"></div>
+      <p class="eyebrow mt">DIGITAL OUT / DO</p><div id="do" class="io-grid"></div>
+    </section>
+    <section data-page="settings" class="page" hidden>
+      <div class="row"><div><h3>設定とファイル</h3><p class="hint">教示点とプログラムを JSON で持ち出せます。</p></div></div>
+      <div class="button-row"><button id="local-save">保存</button><button id="local-load">読込</button><button id="export">JSON 出力</button><button id="import">JSON 読込</button><input id="import-file" type="file" accept=".json,application/json" hidden></div>
+      <details id="sim-settings"><summary>シミュレーターの形状・加減速</summary>
+        <p class="hint">モデルは仮寸法です。DH 形式、長さ mm、角度 °、速度 °/s。実機の設定には適用しません。</p>
+        <label class="sr-only" for="config">形状設定 JSON</label><textarea id="config" rows="7" spellcheck="false"></textarea>
+        <div class="button-row"><button id="apply-config" class="primary">仮形状に適用</button><button id="reset-config">編集欄を既定に戻す</button></div>
+      </details>
+      <details id="device-settings" hidden><summary>実機の Wi-Fi / OTA</summary>
+        <label class="stack">本体の関節・PWM設定 JSON <textarea id="fw-config" rows="7" spellcheck="false" readonly></textarea></label>
+        <p class="hint">DHは実寸、PWMは安全に測定した範囲を入力。適用はRAMに反映されます。保存は別操作です。</p>
+        <div class="button-row"><button id="apply-fw-config">実機の設定に適用</button><button id="copy-fw-config">本体から再読込</button></div>
+        <p class="hint">Wi-Fi設定は停止・電源OFFで変更し、通常の再起動で適用します。</p>
+        <label class="stack">接続先 SSID <input id="ssid" maxlength="32" autocomplete="off"></label><label class="stack">Wi-Fi パスワード <input id="password" type="password" maxlength="63" autocomplete="off"></label>
+        <label class="check"><input id="ap-only" type="checkbox"> 本体アクセスポイントのみ使用</label>
+        <button id="wifi">Wi-Fi 設定を保存</button>
+        <p class="hint mt">OTAは外部停止を開いてサーボ電源を切ってから実行します。アプリ用 .bin のみ。</p>
+        <input id="ota-file" type="file" accept=".bin"><label class="check"><input id="ota-confirm" type="checkbox"> 外部停止を開き、指定した更新ファイルを確認した</label>
+        <button id="ota">OTA 書き込み</button>
+      </details>
+    </section>
+    <footer class="over">
+      <div class="row"><label for="override"><strong>速度オーバーライド</strong></label><output class="mono" id="override-out">60%</output></div>
+      <input id="override" type="range" min="1" max="100" value="60" aria-label="速度オーバーライド">
+      <div class="ruler"><span>1%</span><span>50%</span><span>100%</span></div>
+    </footer>
+  </section>
+  <section class="panel diagnostics" aria-labelledby="joint-h">
+    <header class="panel-head"><div><p class="eyebrow">03 / TELEMETRY</p><h2 id="joint-h">関節モニター</h2></div><span class="pill" id="angles-tag">実測なし</span></header>
+    <div id="joints" class="joints"></div>
+    <p class="hint pad">SG90 系は内部の角度を取得できません。3D表示は指令と設定からの計算です。</p>
+  </section>
+  <section class="panel alarm-panel" aria-labelledby="alarm-h">
+    <header class="panel-head"><div><p class="eyebrow">04 / EVENTS</p><h2 id="alarm-h">アラーム履歴</h2></div><button id="clear-log">履歴クリア</button></header>
+    <div class="events" id="logs"></div>
+  </section>
+</main>
+
+<dialog id="connection">
+  <form id="connection-form">
+    <p class="eyebrow">DEVICE / LOCAL LINK</p><h2>本体に接続</h2>
+    <p class="hint">実機操作は本体が配信するページ内だけで有効です。ファイル単体はシミュレーターとして動作します。</p>
+    <label class="stack" id="device-address-field">本体 IP <input id="device-address" value="192.168.4.1" spellcheck="false" inputmode="decimal"></label>
+    <label class="stack" id="token-field" hidden>USB シリアルに表示された制御トークン <input id="device-token" type="password" autocomplete="off" spellcheck="false"></label>
+    <div class="button-row"><button id="connection-cancel" type="button">戻る</button><button class="primary" id="connection-go" type="submit">本体ページを開く</button></div>
+  </form>
+</dialog>
+<dialog id="arm-dialog">
+  <form id="arm-form">
+    <p class="eyebrow">DEVICE / ARM INTERLOCK</p><h2>起動姿勢を確認</h2>
+    <p class="hint">サーボ出力はこの姿勢の指令から始まります。現在の姿勢は測れません。ストッパーや支えを使い、可動部から手を離して確認してください。</p>
+    <div id="arm-axis" class="arm-grid"></div>
+    <label class="check"><input id="arm-confirm" type="checkbox"> 実際の姿勢と周囲が安全なことを確認した</label>
+    <div class="button-row"><button id="arm-cancel" type="button">戻る</button><button class="primary" type="submit">ARM 要求を送る</button></div>
+    <p class="hint">次に筐体の ARM ボタンを別途押してください。外部停止を閉じただけでは再開しません。</p>
+  </form>
+</dialog>
+<dialog id="point-dialog">
+  <form id="point-form"><p class="eyebrow">TEACH / EDIT POINT</p><h2 id="point-title">教示点を編集</h2><p class="hint">角度は指令の保存値です。編集だけでは動きません。</p>
+    <div id="point-axis" class="arm-grid"></div><div class="button-row"><button id="point-cancel" type="button">戻る</button><button class="primary" type="submit">変更を保存</button></div>
+  </form>
+</dialog>
+<div class="toast" id="toast" hidden role="status"></div>
+<script>{{JS}}</script>
+</body></html>

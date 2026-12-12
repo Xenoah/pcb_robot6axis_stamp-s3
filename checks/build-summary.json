@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-12-12T00:20:00.160796+00:00",
+  "idf": "v5.5.3",
+  "target": "esp32s3",
+  "psram": false,
+  "real_hardware_tested": false,
+  "builds": {
+    "mcpwm": {
+      "bytes": 1618896,
+      "sha256": "d41c0fafc449c378a730d24228f07f1882e6a4d6f97e73a05dbefda43904e6aa",
+      "app_partition_bytes": 3670016,
+      "free_app_bytes": 2051120,
+      "oled": false
+    },
+    "ledc": {
+      "bytes": 1612352,
+      "sha256": "f46f6519bdee23750d2daffa4e3a188355fb0c0dabb441bb48129e29ac2ca666",
+      "app_partition_bytes": 3670016,
+      "free_app_bytes": 2057664,
+      "oled": false
+    },
+    "oled-study": {
+      "bytes": 1620736,
+      "sha256": "c3ca98ce2d397aa5a6ca96420b4b7e5c20f1ba8d38f04d1f508adca2720b2b11",
+      "oled": true,
+      "status": "OPTIONAL_SOFTWARE_ONLY_HARDWARE_ON_HOLD"
+    }
+  },
+  "iram_normal_path_symbols_checked": 8,
+  "pendant_sha256": "ad1db3f2c3b540dd9b40dd79cc882126b6eaa3cf65f8e33c9aa798321123aa1a"
+}

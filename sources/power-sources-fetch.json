@@ -1,0 +1,29 @@
+[
+  {
+    "name": "tensility-page",
+    "url": "https://tensility.com/54-00166",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "tensility-drawing",
+    "url": "https://tensility.com/pdffiles/54-00166.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "pj102ah",
+    "url": "https://www.sameskydevices.com/product/resource/pj-102ah.pdf",
+    "file": "pj102ah.pdf",
+    "bytes": 255832
+  },
+  {
+    "name": "parallax-downloads",
+    "url": "https://www.parallax.com/package/parallax-standard-servo-downloads/",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "tps5430",
+    "url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+    "file": "tps5430.pdf",
+    "bytes": 2200691
+  }
+]

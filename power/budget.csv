@@ -1,0 +1,3 @@
+scenario,servo_A,servo_W,efficiency_assumed,servo_converter_loss_W,logic_converter_loss_W,input_A_at_low_line,input_path_loss_W,total_input_W_at_low_line,shunt_loss_W,shunt_drop_V,external_meter_loop_max_ohm
+continuous_target,6,33.0,0.85,5.823529411764707,0.5294117647058825,2.0120162079083412,1.1066089143495879,43.45955009082017,0.36,0.06,0.016666666666666666
+short_target_duration_unqualified,8,44.0,0.8,11.0,0.75,2.7909738717339665,1.5350356294536818,60.28503562945368,0.64,0.08,0.0125

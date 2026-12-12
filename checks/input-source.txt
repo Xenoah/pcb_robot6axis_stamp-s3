@@ -1,0 +1,2 @@
+/workspace/scratch/193080ebc0b3/mr6-s3a-input/MicroRobot-6-RevC-S007-Basic-study.zip
+SHA256 8fc29aeb192c1e32fa9455bc8fafeef1338b354d4c3aed77f0539df6a3056c96
