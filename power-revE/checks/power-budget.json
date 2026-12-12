@@ -1,0 +1,104 @@
+{
+  "qualified": false,
+  "actual_servo_stall_upper_bound": "unknown",
+  "short_time_duration_s": null,
+  "budget": [
+    {
+      "mode": "continuous_assumption",
+      "servo_w": 66.0,
+      "servo_efficiency_assumed": 0.85,
+      "logic_w": 3,
+      "logic_efficiency_assumed": 0.85,
+      "input_low_v": 21.6,
+      "path_drop_assumed_v": 0.55,
+      "input_a": 3.8563643984909883,
+      "source_w": 83.29747100740535,
+      "converter_loss_w": 12.176470588235297,
+      "input_path_loss_w": 2.1210004191700436
+    },
+    {
+      "mode": "short_time_assumption_duration_UNDEFINED",
+      "servo_w": 88.0,
+      "servo_efficiency_assumed": 0.8,
+      "logic_w": 3,
+      "logic_efficiency_assumed": 0.85,
+      "input_low_v": 21.6,
+      "path_drop_assumed_v": 0.55,
+      "input_a": 5.3933212239765265,
+      "source_w": 116.49573843789298,
+      "converter_loss_w": 22.529411764705884,
+      "input_path_loss_w": 2.9663266731870896
+    }
+  ],
+  "legacy_shunt": [
+    {
+      "a": 12,
+      "legacy_10mohm_drop_v": 0.12,
+      "legacy_10mohm_loss_w": 1.44,
+      "ina226_overrange": true
+    },
+    {
+      "a": 16,
+      "legacy_10mohm_drop_v": 0.16,
+      "legacy_10mohm_loss_w": 2.56,
+      "ina226_overrange": true
+    }
+  ],
+  "bank_comparison": [
+    {
+      "banks": 3,
+      "servos_per_bank": 4,
+      "continuous_a": 4.0,
+      "short_time_a": 5.333333333333333,
+      "decision": "NOT ADOPTED: imbalance, minimum limit plus ripple, inductors, OVP/cut and common 5.5 V meter unresolved"
+    },
+    {
+      "banks": 4,
+      "servos_per_bank": 3,
+      "continuous_a": 3.0,
+      "short_time_a": 4.0,
+      "decision": "NOT ADOPTED: imbalance, minimum limit plus ripple, inductors, OVP/cut and common 5.5 V meter unresolved"
+    },
+    {
+      "banks": 6,
+      "servos_per_bank": 2,
+      "continuous_a": 2.0,
+      "short_time_a": 2.6666666666666665,
+      "decision": "NOT ADOPTED: imbalance, minimum limit plus ripple, inductors, OVP/cut and common 5.5 V meter unresolved"
+    }
+  ],
+  "external_meter_loop_drop_budget_example_v": 0.1,
+  "external_meter_loop_r_max_ohm": 0.00625,
+  "single_tps5430_example": {
+    "vin_max": 26.4,
+    "vout": 5.5,
+    "inductance_h": 1.5e-05,
+    "frequency_min_hz": 400000,
+    "ripple_a": 0.7256944444444443,
+    "limit_min_a": 4,
+    "notes": "Example only: 4 A load + half ripple exceeds minimum switch limit; L Isat must cover worst-case limit up to 6 A and temperature, not just nominal current."
+  },
+  "mosfet_examples": [
+    {
+      "part": "AO3401A",
+      "r_ohm_at_minus4V5": 0.06,
+      "p_at12A_w": 8.64,
+      "p_at16A_w": 15.36
+    },
+    {
+      "part": "AO3400A",
+      "r_ohm_at4V5": 0.032,
+      "p_at12A_w": 4.6080000000000005,
+      "p_at16A_w": 8.192
+    }
+  ],
+  "thermal_copper_example": {
+    "thickness_m": 3.5e-05,
+    "length_m": 0.05,
+    "width_m": 0.01,
+    "copper_resistivity_20C_ohm_m": 1.724e-08,
+    "one_conductor_r_ohm": 0.0024628571428571434,
+    "loop_loss_at16A_w": 1.2609828571428574,
+    "notes": "Illustrative positive AND return, ignores necks/vias/pads/temperature; NOT IPC ampacity or qualified PCB."
+  }
+}

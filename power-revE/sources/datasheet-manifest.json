@@ -1,0 +1,68 @@
+[
+  {
+    "name": "C1035",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310301641_Sunlord-SDFL1608S100KTF_C1035.pdf",
+    "retrieved_utc": "2026-12-12T00:50:27.015410+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "C1046",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2310301641_Sunlord-SDFL2012S100KTF_C1046.pdf",
+    "retrieved_utc": "2026-12-12T00:50:32.050458+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "C61063",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XLSEMI-XL1509-5-0E1_C61063.pdf",
+    "retrieved_utc": "2026-12-12T00:50:42.559370+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "C22452",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101107_MDD-Microdiode-Semiconductor-SS54_C22452.pdf",
+    "retrieved_utc": "2026-12-12T00:50:47.966034+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "C430605",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_DORABO-DB128H-5-08-2P-BK-S_C430605.pdf",
+    "retrieved_utc": "2026-12-12T00:50:52.902332+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "C395868",
+    "url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2301061509_DORABO-DB128L-5-08-2P-GN-S_C395868.pdf",
+    "retrieved_utc": "2026-12-12T00:50:57.408072+00:00",
+    "status": "unconfirmed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "TPS5430",
+    "url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+    "retrieved_utc": "2026-12-12T00:51:02.988612+00:00",
+    "bytes": 2200691,
+    "sha256": "7b79bdb7b425c81987920c102d2c115647e510f4c4591fd1c5f9c54b2998b434",
+    "status": "retrieved"
+  },
+  {
+    "name": "AO3400A",
+    "url": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3400A.pdf",
+    "retrieved_utc": "2026-12-12T00:51:08.400116+00:00",
+    "bytes": 317848,
+    "sha256": "9c60d0b6c1ddc7609a4b788a91181468d8ffe6c3e9ba425c3d8ffc5ba88c5033",
+    "status": "retrieved"
+  },
+  {
+    "name": "AO3401A",
+    "url": "https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf",
+    "retrieved_utc": "2026-12-12T00:51:13.360716+00:00",
+    "bytes": 326568,
+    "sha256": "0d8e3261ae280e007b5837fff60c55142f2d92af71edc4d02aee6f7a760a785c",
+    "status": "retrieved"
+  }
+]

@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import { build } from 'esbuild';
+const bundle=await build({entryPoints:['src/main.ts'],bundle:true,minify:true,platform:'browser',target:['chrome113','firefox115','safari17'],format:'iife',write:false,legalComments:'none'});
+const css=await fs.readFile('src/style.css','utf8');
+const license=await fs.readFile('node_modules/three/LICENSE','utf8');
+const shell=await fs.readFile('src/shell.html','utf8');
+const js=bundle.outputFiles[0].text.replaceAll(/<\/script/gi,'<\\/script');
+const result=shell.replace('{{CSS}}',()=>css).replace('{{JS}}',()=> '/* Three.js license:\n'+license+'\n*/\n'+js);
+await fs.mkdir('dist',{recursive:true});
+await fs.writeFile('dist/index.html',result);
+await fs.writeFile('dist/THREE-LICENSE.txt',license);
+console.log('dist/index.html:',Buffer.byteLength(result),'bytes, assets inline');

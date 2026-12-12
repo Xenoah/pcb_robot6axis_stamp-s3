@@ -1,0 +1,7 @@
+{
+  "url": "https://lrks.github.io/jlcpcb-economic-parts/economic-parts.csv",
+  "bytes": 776173,
+  "sha256": "3981636e7b2362aedc917ca8af89fd3e9ef28d9109190b3eae006395839bd2cf",
+  "purpose": "candidate discovery only; never proves JLC Basic status",
+  "coverage": "not an exhaustive official live library search"
+}

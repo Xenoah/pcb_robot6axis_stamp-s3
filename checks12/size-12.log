@@ -1,0 +1,41 @@
+Executing action: size
+Running ninja in directory /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12
+Executing "ninja all"...
+[1/4] cd /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/esp-idf/esptool_py && /workspace/shared/_mr6_sdk/tools/python_env/idf5.5_py3.12_env/bin/python /workspace/shared/_mr6_sdk/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/partition_table/partition-table.bin /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/MicroRobot-6.bin
+MicroRobot-6.bin binary size 0x18c310 bytes. Smallest app partition is 0x380000 bytes. 0x1f3cf0 bytes (56%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/bootloader/esp-idf/esptool_py && /workspace/shared/_mr6_sdk/tools/python_env/idf5.5_py3.12_env/bin/python /workspace/shared/_mr6_sdk/esp-idf-v5.5.3/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/bootloader/bootloader.bin
+Bootloader binary size 0x5160 bytes. 0x2ea0 bytes (36%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'
+Running ninja in directory /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12
+Executing "ninja size"...
+[0/1] cd /workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12 && /workspace/shared/MicroRobot-6-RevD-S3A-PWM-study/.build-tools/lib/python3.12/site-packages/cmake/data/bin/cmake -D "IDF_SIZE_TOOL=/workspace/shared/_mr6_sdk/tools/python_env/idf5.5_py3.12_env/bin/python;-m;esp_idf_size" -D MAP_FILE=/workspace/shared/MicroRobot-6-RevE-Basic-Power/build-12/MicroRobot-6.map -D OUTPUT_JSON= -P /workspace/shared/_mr6_sdk/esp-idf-v5.5.3/tools/cmake/run_size_tool.cmake
+                           Memory Type Usage Summary                            
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory            ┃              ┃          ┃                ┃               ┃
+┃ Type/Section      ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash Data        │       750912 │          │                │               │
+│    .rodata        │       750656 │          │                │               │
+│    .appdesc       │          256 │          │                │               │
+│ Flash Code        │       746376 │          │                │               │
+│    .text          │       746376 │          │                │               │
+│ DIRAM             │       127607 │    37.34 │         214153 │        341760 │
+│    .text          │        87775 │    25.68 │                │               │
+│    .data          │        21200 │      6.2 │                │               │
+│    .bss           │        18632 │     5.45 │                │               │
+│ IRAM              │        16384 │    100.0 │              0 │         16384 │
+│    .text          │        15356 │    93.73 │                │               │
+│    .vectors       │         1028 │     6.27 │                │               │
+│ RTC SLOW          │           32 │     0.39 │           8160 │          8192 │
+│    .force_slow    │           32 │     0.39 │                │               │
+│ RTC FAST          │           24 │     0.29 │           8168 │          8192 │
+│    .rtc_reserved  │           24 │     0.29 │                │               │
+└───────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 1622679 bytes (.bin may be padded larger)
+Note: The reported total sizes may be smaller than those in the technical 
+reference manual due to reserved memory and application configuration. The total
+flash size available for the application is not included by default, as it 
+cannot be reliably determined due to the presence of other data like the 
+bootloader, partition table, and application partition size.

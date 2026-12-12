@@ -1,0 +1,350 @@
+[
+  {
+    "path": "firmware/sdkconfig.mcpwm.defaults",
+    "sha256": "aaa452c7303bf90548d2f75fd849e8f9f0f78dfc7ba16f3ae3ea03402b8734f1"
+  },
+  {
+    "path": "firmware/README.md",
+    "sha256": "9f6f57b750d832039a62c81a3edfc0da099e3a6b53754158c16f1628ec737f1d"
+  },
+  {
+    "path": "firmware/partitions.csv",
+    "sha256": "870ebdd50a33e9aad01ff55148d0a9532b44c0c0a34d7e1cb621899c15cbc35e"
+  },
+  {
+    "path": "firmware/sdkconfig.defaults",
+    "sha256": "d4447bb88ee269c718e4796ea9aa0435d1cfa53cc324b586d3ea8996f6e4085a"
+  },
+  {
+    "path": "firmware/.gitignore",
+    "sha256": "19a3e0f81066c5787fa0739c0e98aed1eb6d14b20aa02e8cf09318462fdba1b1"
+  },
+  {
+    "path": "firmware/sdkconfig.ledc.defaults",
+    "sha256": "90d00891c8266807354997675064d938db998abeae8670e743ab576d9e6901e7"
+  },
+  {
+    "path": "firmware/CMakeLists.txt",
+    "sha256": "907f9c1f5e8d5ade75f72cdd9c3c21ab23675fdadc28912a5aba484839e5221a"
+  },
+  {
+    "path": "firmware/PORT-STATUS.md",
+    "sha256": "0afa85ad0174659a45ff7d8e27fa3a46185b4375c95d848756e389876d4e8241"
+  },
+  {
+    "path": "firmware/sdkconfig.oled-study.defaults",
+    "sha256": "6ae631dd2d47a1ea7383580e8ff2d8dee48aa4d82b6aab8d480135854a38c6d8"
+  },
+  {
+    "path": "firmware/main/oled.hpp",
+    "sha256": "bdc0d61bc6b57a62ffbf371318789f14200ca8f0ab8f3f0cebab7955ca6e9034"
+  },
+  {
+    "path": "firmware/main/pendant.html",
+    "sha256": "ad1db3f2c3b540dd9b40dd79cc882126b6eaa3cf65f8e33c9aa798321123aa1a"
+  },
+  {
+    "path": "firmware/main/pwm_driver.hpp",
+    "sha256": "e513bc0c157a50df0b9ae72a8f8df50bf353477372179eed41269659f6056507"
+  },
+  {
+    "path": "firmware/main/oled.cpp",
+    "sha256": "e2eb612f4b7b29a4652cbc94b97adbc8a194fc657f5a73fbd3053c0ce3f72b16"
+  },
+  {
+    "path": "firmware/main/board.cpp",
+    "sha256": "8afeafce7fd48e6ffad7044a27a3129bbd91058fd5214aa33492debafbfdee43"
+  },
+  {
+    "path": "firmware/main/pwm_iram.lf",
+    "sha256": "bbfc0db9367498ac1c7de0a168387ee980c3112cd19ebe52975806c43dc57155"
+  },
+  {
+    "path": "firmware/main/gate_policy.hpp",
+    "sha256": "b7c92028914c8ef7025ef8dc9f9d06780dfaefa062c8b2b0db0f06ff504330b4"
+  },
+  {
+    "path": "firmware/main/network.cpp",
+    "sha256": "f7ca2828fd623fcb6150c9b1e39eb81d51e2f20ea5ef41c3e5aa99ca0f653527"
+  },
+  {
+    "path": "firmware/main/runtime.hpp",
+    "sha256": "6091c7f01fd17a76ba6ee313b0d4ec843157c6e0a3dd6f3a1ab1cdc996d5a2cc"
+  },
+  {
+    "path": "firmware/main/board.hpp",
+    "sha256": "d1ca6dde9a4fed8adf4c7a6ddf44c83ceb921950f13aee773352d35d805f7fd5"
+  },
+  {
+    "path": "firmware/main/oled_pixels.cpp",
+    "sha256": "6c7e9697dc0c56bca8bc73b391daa0318d2d75dd775699d31e0e26836db485b9"
+  },
+  {
+    "path": "firmware/main/pwm_driver.cpp",
+    "sha256": "fa12960a62b6e1c886f5365196af6de5f2554705c5a3e3043296e2284bfc8510"
+  },
+  {
+    "path": "firmware/main/Kconfig.projbuild",
+    "sha256": "68976f033cba3ca594d4cce534b646f81adc83f874116e9a755ca60532fa1474"
+  },
+  {
+    "path": "firmware/main/CMakeLists.txt",
+    "sha256": "793cc76f10bb44cc9d811de86e9dc81322cf552bce034e449c1ecde1734d49a6"
+  },
+  {
+    "path": "firmware/main/app_main.cpp",
+    "sha256": "f787e3d75a1cb8549242712178fd1da89d8c08780b4014cadec8a14b2d2493c1"
+  },
+  {
+    "path": "firmware/main/ble.cpp",
+    "sha256": "032993f211e36f8b1c63b159c3cff8db6f0612bce1b6bf9b89c15a08d91f88c1"
+  },
+  {
+    "path": "firmware/test/oled_test.cpp",
+    "sha256": "d9f0e015d40f103e662e51098bba535cce4a87322dc3d1aee966eb4eaa905e86"
+  },
+  {
+    "path": "firmware/test/gate_policy_test.cpp",
+    "sha256": "aa7d97ac0f1195bba96e001d12ddcc70be0cbd3d7b6e5ae77089ad5407acc338"
+  },
+  {
+    "path": "firmware/test/pwm_driver_test.cpp",
+    "sha256": "747bc8c7e9530bc49bd21b40d66d6443bebad98c5e5d46bc991701b3e901ddde"
+  },
+  {
+    "path": "firmware/scripts/embed-pendant.sh",
+    "sha256": "3f0308a94bd579b41ed6f6f7c1c65de88c4216977a07cc407a91190bbd1d8a63"
+  },
+  {
+    "path": "firmware/components/motion/geom.hpp",
+    "sha256": "088ef64cd61caea66f15cc2d6955e734258780fe0627bf6c91bdbdf7121d661e"
+  },
+  {
+    "path": "firmware/components/motion/README.md",
+    "sha256": "1c752e6da80dd3fbfd5669ebafbcb94fba121caeec35dbda0cd1503b1e1e4c9b"
+  },
+  {
+    "path": "firmware/components/motion/kinematics.cpp",
+    "sha256": "c78336e7163fb6f9023326bce4c5fd7235fdfe29aa5190fcb33ddfb3a3edaa4d"
+  },
+  {
+    "path": "firmware/components/motion/controller.cpp",
+    "sha256": "f0a81b690e5091ff7d1003556d09e27057d471e0cffe3ea753c8eedc4827e655"
+  },
+  {
+    "path": "firmware/components/motion/CMakeLists.txt",
+    "sha256": "dece882afc9eea7c4ee89aae50fdb79585f9664a0129bb51bac9986598a62a05"
+  },
+  {
+    "path": "firmware/components/motion/tests/run.sh",
+    "sha256": "f5909023ebddf308f19a5e742aec2eefd4bb5ad5316b475b0377cde7240578d2"
+  },
+  {
+    "path": "firmware/components/motion/tests/motion_test.cpp",
+    "sha256": "bb48297f51ef0a42894bc904ef221f073046fa2a178f6cf043e9a4879111b957"
+  },
+  {
+    "path": "firmware/components/motion/include/motion.hpp",
+    "sha256": "6f3ab55ac472a33019ba409cf1b356558c1920976df24a7f4c31e26aeb986f27"
+  },
+  {
+    "path": "firmware/test/fake/esp_attr.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/sdkconfig.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/esp_err.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/esp_timer.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/fake_idf.hpp",
+    "sha256": "a84360746b718cd7577aee3b222f6d74bdcff347b4299b8ead2905ba54b4ebd9"
+  },
+  {
+    "path": "firmware/test/fake/freertos/FreeRTOS.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/freertos/task.h",
+    "sha256": "410690841133d7f102ab22de2fc308a8fda58059d02f311a34853374bb706a91"
+  },
+  {
+    "path": "firmware/test/fake/freertos/portmacro.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/driver/ledc.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/driver/i2c_master.h",
+    "sha256": "cdc1302916e5b591444b6b53da7196028e6721174642f56f10c626e1cb5497b6"
+  },
+  {
+    "path": "firmware/test/fake/driver/mcpwm_prelude.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/driver/gpio.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "firmware/test/fake/soc/soc_caps.h",
+    "sha256": "e3b9ec5844d503da382082ac64eca5cd76f405ba980af5afe2864eebe7bc4922"
+  },
+  {
+    "path": "web/build.mjs",
+    "sha256": "a1960cabc5ddec642348ce3b0db903d6fadf74ade44e2be956d172dd08551965"
+  },
+  {
+    "path": "web/package.json",
+    "sha256": "7a271841810157878f86b52b766721143d698214bd0b026c2267ec14a8156c8f"
+  },
+  {
+    "path": "web/README.md",
+    "sha256": "69b7064cf7ccdae43f26e8b1ee2cc33441f65b9a2132b2b5ba97a72477853bdb"
+  },
+  {
+    "path": "web/package-lock.json",
+    "sha256": "179e1b1b8558cf0f6c3db84c4d073e0623048790fdc4dc5410f3a4d29506f915"
+  },
+  {
+    "path": "web/tsconfig.json",
+    "sha256": "a80748b1a9466b792798eb2df9efe3b26ee4f6ace6c1f0f0c9ecc15fad5c940c"
+  },
+  {
+    "path": "web/dist/index.html",
+    "sha256": "ad1db3f2c3b540dd9b40dd79cc882126b6eaa3cf65f8e33c9aa798321123aa1a"
+  },
+  {
+    "path": "web/dist/THREE-LICENSE.txt",
+    "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+  },
+  {
+    "path": "web/test/sim.test.ts",
+    "sha256": "02dfc525122633c0893f441866f909384c3218273a7cfde4588e5b60c4aedb5e"
+  },
+  {
+    "path": "web/test/browser.mjs",
+    "sha256": "9ba4f95bac2eabaf7449ddfccc8ec9002771b81c8dee7f1dd429ca6520877cc6"
+  },
+  {
+    "path": "web/src/main.ts",
+    "sha256": "4b6bbec9565e5a4967c3e44efc6830a38b43c42c4aa26e12812c50900611dc30"
+  },
+  {
+    "path": "web/src/sim.ts",
+    "sha256": "acb9a1f5a2ac85809c5dfda08435ccd5ec724ce6bc8a9278a17d5b4ecd375904"
+  },
+  {
+    "path": "web/src/device.ts",
+    "sha256": "0ba499ca9353e872904725b77d6dbfc89727f237059aaac70595fe44c9dd1f21"
+  },
+  {
+    "path": "web/src/style.css",
+    "sha256": "70ddd555ab292dcad4d50a211b1c475b874705904980f9bff9debbd9634e8d13"
+  },
+  {
+    "path": "web/src/shell.html",
+    "sha256": "512fa26fcdd2f60d53a8866463d69d43df81f13a94cae03c9a6f4c7adaa6153c"
+  },
+  {
+    "path": "web/src/motion.ts",
+    "sha256": "42ec19a626f10c6c6ac5ddda03737ec488e9a76f7ddcca83f3f20ec5f8977360"
+  },
+  {
+    "path": "web/src/view.ts",
+    "sha256": "1a84b1b4297e54a6fbd2b98de15397214ffac677ca34fe5747963aaa1edd0af1"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/BOM.csv",
+    "sha256": "deea068e5da356a7dfaaf59553d976ab09a3e7a30f5942312e30c4568d479797"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/README.md",
+    "sha256": "64d91c5380d47a034f7e70bec3a0726ecf7f3518e5eac92f349051b5c43ad2b8"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/\u914d\u7dda\u56f3.svg",
+    "sha256": "d225c1ee32915782e3e2a77987352b0779fa26386d6670c248572fa5d74acc80"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/Checks/board-audit.json",
+    "sha256": "038b300f9ef1ffeb4dcdb923f28f1aab27bd124a0ed523b9a8ee40f0be19fe9b"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/Checks/DRC.json",
+    "sha256": "61cb86902985b04ccc36978598627e07f3b9f9d518e4e7bf2e6f9779465bd5db"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/Checks/Circuit-netlist.xml",
+    "sha256": "c4bd10ba64d5fc60e02407974699b69b201c7e45e4c901d617317c385159940d"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/Checks/ERC.txt",
+    "sha256": "fce7ad30112a7c56ad3971404524e08379512e26ee0fa9a767dc41189169f16c"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/Checks/native-and-render.sha256",
+    "sha256": "9b1d077db13f87acb535510b731bd293ac724690dc4de6f85a9216f014a304b6"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_pro",
+    "sha256": "e4cdfe633ba93e4190fb0e961bb41ff1d5f38e8e5c1b0df667c8bd8cba62a6c4"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_sch",
+    "sha256": "66d5afe76a7cc7fdc76707386f1ab1d1562eb4fd3eae3eaa34c1f92c09524c73"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MicroRobot-6.kicad_pcb",
+    "sha256": "aa103d87df3b736926a08a1967b36dd69bd67de5aaa18baf898a79072757669d"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.kicad_sym",
+    "sha256": "31504b356aeb9a662d351b109f70d756b30748d7027216a00c58cb8a5fd0fab5"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/fp-lib-table",
+    "sha256": "35ad267c666ca6d1866323a9e1568d819b6db9853085fe6a61f924d467a8d870"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/sym-lib-table",
+    "sha256": "7c3019db2af21589ee447c9543140fed4308f376a43c2e955f06ba26dcea14bc"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/ATTRIBUTION.md",
+    "sha256": "e9d6063e663e2c55e1a13d03130350397956c6f6af659e589655da8d151b8e46"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/DGS0010A_VSSOP.kicad_mod",
+    "sha256": "d359eafbcdf30b0b019999d9d74e33297d73a87a49efc627f6c8de6c0994d2ca"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/USB_C_HRO_TYPE-C-31-M-12_Edge.kicad_mod",
+    "sha256": "b513bfe507c2c1532ce089487cb4fb14d90d2d87c9e2e89f2244757821c9975a"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/ESP32-S3-WROOM-1_Overhang.kicad_mod",
+    "sha256": "59b5056706c2160d16ca3b6d31a0fef9077a221b197de9f80be27ff25a28ef34"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/RGE0024M_DualPad.kicad_mod",
+    "sha256": "33938f69214712da6695ae5b5d8e3f5c5d44731beff19e4f87602bb17c731310"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/R78K-1.0_SIP3.kicad_mod",
+    "sha256": "c2317937114e06e6b56846cb6fba34af5fb5fc8390a057b1979c1cedd3dfd369"
+  },
+  {
+    "path": "archive/RevB-5V-WROOM/KiCad/MR6.pretty/LICENSE-KICAD.md",
+    "sha256": "285b027a721577d0bc0198f36e948c6c282ddaa4b58fef8ed826749576eb0aef"
+  }
+]

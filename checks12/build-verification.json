@@ -1,0 +1,13 @@
+{
+  "app_bytes": 1622800,
+  "app_sha256": "a022171c7b48be78b80ff7a70a2dfd9d80f072d4ab7ea663a0741c6e887d27ae",
+  "ota_slot_bytes": 3670016,
+  "flash_bytes": 8388608,
+  "psram": false,
+  "oled": false,
+  "backend": "two MCPWM groups / 12 independent comparators",
+  "pendant_bytes": 598355,
+  "pendant_sha256": "2b82c69cde3d2491d5dac4950062621caa6cc37dc61fccd331f92a5473756f02",
+  "iram_symbols": 8,
+  "hardware_power_qualified": false
+}

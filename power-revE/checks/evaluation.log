@@ -1,0 +1,7 @@
+{
+  "checks": "budget invariants and USB path model passed",
+  "official_parts_verified": 25,
+  "input_cont_a": 3.8563643984909883,
+  "input_short_a": 5.3933212239765265,
+  "qualified": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "microrobot6-pendant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"build":"node build.mjs", "test":"node --experimental-strip-types --test test/sim.test.ts", "test:browser":"npm run build && node test/browser.mjs", "check":"tsc --noEmit"},
+  "dependencies": {"three":"0.180.0"},
+  "devDependencies": {"@types/three":"0.180.0","esbuild":"0.25.12","playwright-core":"1.57.0","typescript":"5.9.3"}
+}

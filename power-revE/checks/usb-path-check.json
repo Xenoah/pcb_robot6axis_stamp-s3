@@ -1,0 +1,7 @@
+{
+  "method": "directed connectivity model, NOT SPICE or measurement",
+  "source": "Sch_StampS3_v0.3.3.pdf J2 VBUS-F1-VIN_5V",
+  "carrier_diode_blocks_usb_to_buck": true,
+  "carrier_diode_does_not_block_external_to_host": true,
+  "approved_circuit": false
+}
